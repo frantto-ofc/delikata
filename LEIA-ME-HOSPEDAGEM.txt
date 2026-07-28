@@ -1,0 +1,13 @@
+SITE DELIKATA — PACOTE ESTÁTICO
+
+1. Extraia o arquivo ZIP.
+2. Envie todo o conteúdo extraído para a raiz pública da hospedagem.
+   Exemplos: public_html, www ou a pasta raiz do projeto.
+3. Mantenha as pastas assets, fonts e photos ao lado do index.html.
+
+O pacote funciona em hospedagens de arquivos estáticos, como cPanel,
+Cloudflare Pages, Netlify, GitHub Pages com domínio na raiz e serviços
+equivalentes. Não é necessário instalar Node.js no servidor.
+
+Importante: publique o conteúdo na raiz do domínio ou subdomínio. Os caminhos
+dos recursos começam com "/" e não foram preparados para uma subpasta.
